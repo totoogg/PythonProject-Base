@@ -18,9 +18,15 @@ def revers(num):
     while num > 0:
         reminder = num % 10
         result = result * 10 + reminder
-        num = num // 10
+        num //= 10
 
     return result
+
+def factorial(num):
+    if num < 2:
+        return num
+
+    return factorial(num - 1) * num
 
 if __name__ == '__main__':
     print('cube 2 = ', cube(2))
@@ -32,3 +38,5 @@ if __name__ == '__main__':
     print('custom power 5,7,6 = ', custom_power(5,7,6))
     print('revers 356 =', revers(356))
     print('revers 653 =', revers(653))
+    print('factorial 6 = ', factorial(6))
+    print('factorial 7 = ', factorial(7))
