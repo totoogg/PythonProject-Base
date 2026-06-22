@@ -94,6 +94,23 @@ class Screen:
     def area_cm(self):
         return self.area * self.cm_in_inch
 
+
+pairs = {
+    "{": "}",
+    "(":")",
+    "[":"]"
+}
+
+def valid_parent(char: str):
+    stack = []
+    for chars in char:
+        if char in pairs:
+            stack.append(chars)
+        else:
+            if not (stack and pairs[stack.pop()] == char):
+                return False
+    return not stack
+
 if __name__ == '__main__':
     print(camel_case("helloWorld"))
     print(Person("dddd","asd").full_name)
@@ -110,3 +127,5 @@ if __name__ == '__main__':
         raise ValueError("Unexpected")
 
     print(Screen(15.6,1920,1080).area)
+
+    print(valid_parent("{"))
