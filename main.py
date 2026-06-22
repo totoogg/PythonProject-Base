@@ -48,8 +48,27 @@ class Circle(Shape):
     def perimeter(self):
         return 2 * self.radius * self.pi
 
+
+class SecretResultReached(ValueError):
+    pass
+
+def add(x,y):
+    total = x + y
+    if total == 42:
+        raise SecretResultReached("Secret result reached")
+    return total
+
 if __name__ == '__main__':
     print(camel_case("helloWorld"))
     print(Person("dddd","asd").full_name)
     print(Rectangle(10,20).area())
     print(Circle(10).perimeter())
+    print(add(10,20))
+
+    try:
+        add(30,12)
+    except ValueError as e:
+        assert isinstance(e, SecretResultReached)
+        print("found secret result reached:", e)
+    else:
+        raise ValueError("Unexpected")
