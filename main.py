@@ -58,6 +58,42 @@ def add(x,y):
         raise SecretResultReached("Secret result reached")
     return total
 
+
+class Screen:
+    def __init__(self, diagonal: float, pixels_w: int, pixels_h: int):
+        self.diagonal = diagonal
+        self.pixels_w = pixels_w
+        self.pixels_h = pixels_h
+        self.cm_in_inch = 2.54
+
+    @property
+    def aspect_ratio(self):
+        return self.pixels_w / self.pixels_h
+
+    @property
+    def height(self):
+        return self.diagonal / ((self.aspect_ratio ** 2 + 1) ** 0.5)
+
+    @property
+    def width(self):
+        return self.aspect_ratio * self.height
+
+    @property
+    def height_cm(self):
+        return self.height * self.cm_in_inch
+
+    @property
+    def width_cm(self):
+        return self.width * self.cm_in_inch
+
+    @property
+    def area(self):
+        return self.height * self.width
+
+    @property
+    def area_cm(self):
+        return self.area * self.cm_in_inch
+
 if __name__ == '__main__':
     print(camel_case("helloWorld"))
     print(Person("dddd","asd").full_name)
@@ -72,3 +108,5 @@ if __name__ == '__main__':
         print("found secret result reached:", e)
     else:
         raise ValueError("Unexpected")
+
+    print(Screen(15.6,1920,1080).area)
