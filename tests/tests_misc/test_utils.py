@@ -25,7 +25,7 @@ def test_calculate_average(input_num, expected):
     "input_num, expected",
     [
         (2, True),
-        (4, True),
+        (4, False),
     ]
 )
 def test_is_prime(input_num, expected):

@@ -2,7 +2,9 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="674fb1f1-15a0-40bd-924b-dfbac559c396" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/tests_misc/test_weather.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/contest.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/contest.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/tests_misc/test_utils.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/tests_misc/test_utils.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -286,7 +288,7 @@
       <updated>1782050872570</updated>
       <workItem from="1782050873975" duration="8059000" />
       <workItem from="1782152243268" duration="433000" />
-      <workItem from="1782152812782" duration="11424000" />
+      <workItem from="1782152812782" duration="13136000" />
     </task>
     <servers />
   </component>
