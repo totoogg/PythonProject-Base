@@ -2,8 +2,9 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="674fb1f1-15a0-40bd-924b-dfbac559c396" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/modules/__init__.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/crud.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/modules/department.py" beforeDir="false" afterPath="$PROJECT_DIR$/modules/department.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/modules/employee.py" beforeDir="false" afterPath="$PROJECT_DIR$/modules/employee.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -287,7 +288,7 @@
       <updated>1782050872570</updated>
       <workItem from="1782050873975" duration="8059000" />
       <workItem from="1782152243268" duration="433000" />
-      <workItem from="1782152812782" duration="8047000" />
+      <workItem from="1782152812782" duration="10916000" />
     </task>
     <servers />
   </component>
