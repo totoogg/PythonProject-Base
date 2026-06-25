@@ -1,4 +1,5 @@
 from decimal import Decimal
+from datetime import date as date_type
 from pydantic import BaseModel,ConfigDict
 
 class CurrencyRateOut(BaseModel):
@@ -8,3 +9,4 @@ class CurrencyRateOut(BaseModel):
     from_currency: str
     to_currency: str
     rate: Decimal
+    date: date_type
